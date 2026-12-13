@@ -1,5 +1,5 @@
 # Specify a base image
-FROM node:14
+FROM node:24-slim
 
 # Set the working directory
 WORKDIR /usr/src/app
